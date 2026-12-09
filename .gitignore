@@ -1,0 +1,11 @@
+venv/
+.venv*/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+data/silver/
+data/gold/
+data/_state/
+reports/*.xlsx
+.claude/

@@ -1,0 +1,32 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "required": [
+      "produit_id",
+      "nom",
+      "categorie",
+      "prix_unitaire",
+      "stock_initial"
+    ],
+    "properties": {
+      "produit_id": {
+        "bsonType": "string",
+        "pattern": "^PRD[0-9]{3}$"
+      },
+      "nom": {
+        "bsonType": "string"
+      },
+      "categorie": {
+        "enum": ["Vêtements", "Électronique", "Accessoires"]
+      },
+      "prix_unitaire": {
+        "bsonType": "double",
+        "minimum": 0
+      },
+      "stock_initial": {
+        "bsonType": "int",
+        "minimum": 0
+      }
+    }
+  }
+}

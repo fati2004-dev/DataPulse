@@ -1,0 +1,39 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "required": [
+      "client_id",
+      "nom",
+      "prenom",
+      "email",
+      "ville",
+      "date_inscription",
+      "telephone"
+    ],
+    "properties": {
+      "client_id": {
+        "bsonType": "string",
+        "pattern": "^CLI[0-9]{4}$"
+      },
+      "nom": {
+        "bsonType": "string"
+      },
+      "prenom": {
+        "bsonType": "string"
+      },
+      "email": {
+        "bsonType": ["string", "null"]
+      },
+      "ville": {
+        "bsonType": ["string", "null"]
+      },
+      "date_inscription": {
+        "bsonType": "string",
+        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+      },
+      "telephone": {
+        "bsonType": "string"
+      }
+    }
+  }
+}

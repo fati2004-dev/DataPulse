@@ -1,0 +1,23 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "required": ["commande_id", "client_id", "produit_id",
+                 "quantite", "montant_total", "date_commande", "statut"],
+    "properties": {
+      "commande_id":    { "bsonType": "string", "pattern": "^CMD[0-9]{5}$" },
+      "client_id":      { "bsonType": "string", "pattern": "^CLI[0-9]{4}$" },
+      "produit_id":     { "bsonType": "string", "pattern": "^PRD[0-9]{3}$" },
+      "quantite":       { "bsonType": "int", "minimum": 1 },
+      "prix_unitaire":  { "bsonType": "double", "minimum": 0 },
+      "montant_total":  { "bsonType": "double", "minimum": 0 },
+      "ville_livraison":{ "bsonType": ["string", "null"] },
+      "date_commande":  { "bsonType": "date" },
+      "statut": {
+        "enum": ["payée", "expédiée", "livrée", "annulée", "remboursée"]
+      },
+      "moyen_paiement": { "enum": ["carte", "virement", "cash", "paypal"] },
+      "_ingested_at":   { "bsonType": "date" },
+      "_source":        { "bsonType": "string" }
+    }
+  }
+}

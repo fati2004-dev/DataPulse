@@ -1,0 +1,203 @@
+client_id,nom,prenom,email,ville,date_inscription,telephone
+CLI0001,Riou,Frédéric,traorerobert@example.org,Rabat,2025-05-08,+33 2 41 81 96 00
+CLI0002,Morin,Martin,corinnemarion@example.org,Casablanca,2026-01-25,+33 5 61 37 94 02
+CLI0003,Rocher,Audrey,roger23@example.com,Tanger,2025-02-03,+33 (0)5 19 15 59 40
+CLI0004,Chauveau,Céline,hoareauedouard@example.net,Fès,2025-07-01,0352103413
+CLI0005,Roussel,Alex,cecile52@example.com,Fès,2025-08-18,+33 4 15 19 28 32
+CLI0006,Pinto,Alex,lucie83@example.net,Marrakech,2025-07-25,+33 (0)3 71 05 64 13
+CLI0007,Duhamel,Michelle,marcel76@example.net,Rabat,2025-11-07,+33 4 13 23 88 49
+CLI0008,Gilbert,Isabelle,oetienne@example.org,Kénitra,2025-12-16,02 34 01 22 69
+CLI0009,Andre,Alice,dgodard@example.net,Rabat,2025-05-30,+33 (0)2 48 84 51 46
+CLI0010,Barbier,Cécile,macemichelle@example.com,Tétouan,2025-12-09,+33 2 44 48 93 25
+CLI0011,Ledoux,Isaac,josephtristan@example.com,Meknès,2024-12-01,+33 (0)4 94 43 03 91
+CLI0012,Clément,Nath,wmuller@example.net,Casablanca,2026-07-03,+33 2 55 78 24 89
+CLI0013,Briand,Marcel,michelelanglois@example.com,Casablanca,2026-04-21,0587871331
+CLI0014,Maillot,Alphonse,jacquelinevasseur@example.org,Rabat,2025-01-10,+33 (0)3 71 10 51 83
+CLI0015,Lopes,Marguerite,ibenoit@example.org,Fès,2026-05-31,03 81 76 31 16
+CLI0016,Monnier,Audrey,ubigot@example.org,Fès,2026-04-23,+33 (0)1 82 65 13 33
+CLI0017,Regnier,Caroline,audreyvidal@example.com,Kénitra,2025-11-10,+33 2 22 78 10 80
+CLI0018,Morin,Odette,jacquescordier@example.com,Tétouan,2025-11-24,+33 5 47 02 60 64
+CLI0019,De Sousa,Sébastien,ugrenier@example.net,Casablanca,2026-04-14,02 96 34 30 98
+CLI0020,Bonnet,Océane,bertrand09@example.com,Kénitra,2025-12-11,+33 1 80 81 21 91
+CLI0021,Parent,Noël,kmathieu@example.org,Fès,2026-02-08,+33 (0)2 29 69 98 54
+CLI0022,Martins,Marguerite,olivier46@example.org,Kénitra,2026-04-21,0633510799
+CLI0023,Roussel,David,corinneaubry@example.org,Meknès,2026-11-10,0218354278
+CLI0024,Fischer,Thibaut,martineautherese@example.net,Fès,2025-07-06,+33 (0)2 58 41 18 24
+CLI0025,Carre,Josette,michellele-goff@example.org,Oujda,2026-05-03,0754016400
+CLI0026,Le Roux,Pénélope,luciecharles@example.org,Tétouan,2026-06-14,05 65 80 11 28
+CLI0027,Da Silva,Victoire,isabelle82@example.com,Tanger,2025-02-22,+33 (0)4 66 50 53 31
+CLI0028,Monnier,Renée,vlegendre@example.org,Casablanca,2026-11-05,+33 3 10 26 02 56
+CLI0029,Laroche,Nathalie,reneleroux@example.net,Marrakech,2025-02-07,01 69 73 37 54
+CLI0030,Dumas,Maurice,delmasleon@example.com,,2025-07-28,0218458685
+CLI0031,Leroy,Gabriel,joseph94@example.org,Agadir,2025-02-08,04 85 56 98 16
+CLI0032,Verdier,Laurent,benjamin60@example.net,Tanger,2026-11-04,+33 4 95 61 59 51
+CLI0033,Fouquet,Théophile,margot65@example.com,Marrakech,2026-05-11,0255366299
+CLI0034,Hernandez,Anne,baillysebastien@example.org,Fès,2025-10-15,0637773872
+CLI0035,Delmas,Émile,,Agadir,2026-08-13,+33 4 67 33 20 03
+CLI0036,Ollivier,Juliette,pineauarnaude@example.net,Rabat,2026-02-06,+33 5 31 76 32 01
+CLI0037,Merle,Audrey,josephgrenier@example.net,Rabat,2025-11-11,+33 (0)3 84 17 27 88
+CLI0038,Valentin,Timothée,uraymond@example.net,Meknès,2025-10-13,02 98 77 43 48
+CLI0039,Vallée,Lorraine,robertbesnard@example.org,Rabat,2026-05-24,0375455812
+CLI0040,Fernandes,Nicolas,jlemonnier@example.net,Agadir,2025-05-01,+33 (0)5 58 65 87 60
+CLI0041,Leclerc,Victoire,,Agadir,2026-05-10,+33 (0)5 19 70 54 66
+CLI0042,Tanguy,Océane,clairevasseur@example.com,Tétouan,2025-10-20,01 55 65 62 72
+CLI0043,Loiseau,Élisabeth,carlierjeanne@example.net,Tanger,2026-04-14,+33 (0)2 30 62 72 04
+CLI0044,Gillet,Victor,cecilemillet@example.com,Casablanca,2026-06-30,04 30 64 17 08
+CLI0045,Roux,Adèle,manonmuller@example.net,Oujda,2024-12-17,+33 (0)3 83 30 92 32
+CLI0046,Reynaud,Marguerite,thibaultmartin@example.com,Kénitra,2026-05-13,0498299124
+CLI0047,Nicolas,Inès,langloishortense@example.net,Rabat,2026-10-22,05 45 31 93 14
+CLI0048,Pottier,Joséphine,morenosabine@example.org,Meknès,2025-08-12,04 99 18 50 67
+CLI0049,Gautier,Aurore,luce72@example.com,Rabat,2025-04-01,0699769453
+CLI0050,Fernandez,Roger,wberger@example.com,Kénitra,2026-02-01,04 81 07 52 73
+CLI0051,Monnier,Susanne,zacharie49@example.net,Tanger,2026-09-30,0142831367
+CLI0052,Berthelot,Patricia,marieollivier@example.net,Tétouan,2026-05-22,06 10 14 36 34
+CLI0053,Dupré,Inès,christelle88@example.com,Agadir,2025-10-12,0489744431
+CLI0054,Mace,Léon,georges82@example.org,Tétouan,2025-05-03,04 27 98 94 13
+CLI0055,Collet,Michel,joseph40@example.net,Fès,2026-01-04,+33 4 26 00 84 27
+CLI0056,Henry,Alexandre,charlotte77@example.com,Rabat,2025-04-08,+33 (0)3 86 71 16 71
+CLI0057,Verdier,Louise,fernandeshenri@example.net,Casablanca,2025-07-09,+33 (0)3 84 18 69 99
+CLI0058,Jean,Philippine,clebreton@example.com,Fès,2026-09-15,04 65 99 09 13
+CLI0059,Toussaint,Marcel,,Tanger,2025-03-31,+33 (0)2 97 06 79 74
+CLI0060,David,Nicolas,maryse47@example.org,Rabat,2026-05-03,+33 4 13 93 61 83
+CLI0061,Jourdan,Henri,valerie21@example.org,Fès,2025-03-24,0442717464
+CLI0062,Charrier,Élodie,fnavarro@example.net,Rabat,2024-12-16,04 74 94 01 39
+CLI0063,Coste,Alphonse,hortense02@example.com,Meknès,2025-12-24,04 30 29 67 17
+CLI0064,Lévêque,Anouk,tristan12@example.com,Tanger,2025-10-01,04 42 68 07 15
+CLI0065,Fleury,Tristan,leleuanne@example.net,Oujda,2026-08-18,+33 (0)6 35 60 38 59
+CLI0066,Boulay,Colette,dsamson@example.org,Agadir,2025-06-11,+33 4 42 77 10 93
+CLI0067,Lacombe,Hugues,francoise08@example.com,Marrakech,2025-01-27,+33 2 48 71 27 48
+CLI0068,Munoz,Richard,eguillet@example.org,Agadir,2025-11-05,+33 5 31 39 82 14
+CLI0069,Leleu,Sophie,yleblanc@example.net,Agadir,2025-06-11,+33 (0)4 34 49 97 27
+CLI0070,Tanguy,Christine,xavier88@example.com,Fès,2025-11-04,0345396360
+CLI0071,Prévost,Noémi,zmunoz@example.com,Tanger,2025-09-11,+33 7 80 28 95 17
+CLI0072,Roussel,Édith,ugarcia@example.org,Rabat,2025-09-30,+33 2 22 74 59 61
+CLI0073,Boulanger,Dominique,oprevost@example.net,Tétouan,2026-10-06,01 64 91 34 31
+CLI0074,Gay,Eugène,hebertjacques@example.net,Marrakech,2025-07-06,+33 (0)1 74 50 45 56
+CLI0075,Rodrigues,Patrick,rmoreno@example.org,Kénitra,2025-03-28,+33 2 28 96 93 79
+CLI0076,Meunier,Nicolas,qdiaz@example.com,Fès,2025-06-02,+33 (0)6 37 48 21 75
+CLI0077,Coste,Théophile,qblot@example.com,Marrakech,2026-09-03,0355671369
+CLI0078,Pelletier,Hortense,martine40@example.net,Oujda,2025-09-19,0141909743
+CLI0079,Seguin,Suzanne,matthieu39@example.com,Meknès,2026-04-26,+33 2 37 04 70 95
+CLI0080,Foucher,Gilles,colletvictor@example.net,Tanger,2025-10-04,+33 3 56 28 58 84
+CLI0081,Gaillard,Pierre,vcollet@example.com,Kénitra,2026-08-02,+33 (0)6 38 12 36 85
+CLI0082,Robin,Sophie,qgarcia@example.net,Fès,2025-02-19,04 98 49 65 13
+CLI0083,Georges,André,juliette31@example.net,Agadir,2026-08-17,04 58 61 20 04
+CLI0084,Teixeira,Gabriel,huetelise@example.org,Casablanca,2025-09-13,04 99 86 92 61
+CLI0085,Camus,Laetitia,cguyot@example.net,Fès,2025-08-30,+33 5 96 73 51 58
+CLI0086,Imbert,Agathe,chauvinrobert@example.org,Casablanca,2025-02-18,02 34 39 00 53
+CLI0087,Marchand,Simone,danielsalmon@example.net,Agadir,2025-04-25,+33 3 73 52 90 42
+CLI0088,Dumont,Élodie,susanne21@example.net,Meknès,2026-09-19,+33 (0)2 57 05 39 50
+CLI0089,Roger,Rémy,marchandnicole@example.com,Tanger,2025-12-29,+33 (0)1 83 77 58 91
+CLI0090,Sauvage,Constance,laetitiabertrand@example.net,Rabat,2026-07-17,0633007661
+CLI0091,Marin,Michèle,flegrand@example.com,Fès,2026-03-03,+33 1 88 24 99 85
+CLI0092,Weber,Jeannine,cecile89@example.com,Tétouan,2025-02-01,+33 (0)3 64 67 36 57
+CLI0093,Alexandre,Arnaude,bouvieraurelie@example.com,Agadir,2026-04-16,0516271111
+CLI0094,Lesage,Étienne,suzanne28@example.org,Fès,2026-02-14,0252656049
+CLI0095,Langlois,Adrienne,verdiercorinne@example.org,Oujda,2025-03-16,03 68 15 85 14
+CLI0096,Baudry,Maurice,xguilbert@example.net,Meknès,2026-03-07,+33 (0)4 15 02 44 55
+CLI0097,Robert,Jules,genevievedescamps@example.com,Oujda,2025-01-09,+33 1 56 18 36 67
+CLI0098,Leblanc,Hugues,thierry59@example.net,Marrakech,2025-01-20,+33 (0)2 96 29 01 47
+CLI0099,Peltier,Audrey,cseguin@example.com,Tanger,2025-06-16,+33 2 48 56 14 97
+CLI0100,Laine,Margot,benjamin36@example.net,Marrakech,2024-12-28,+33 (0)3 58 43 24 45
+CLI0101,Mathieu,Aimé,bletellier@example.org,Fès,2025-02-24,03 71 88 51 60
+CLI0102,Nguyen,Alfred,ugarnier@example.net,Kénitra,2025-10-15,05 59 41 60 52
+CLI0103,Maurice,Céline,,Kénitra,2025-10-20,02 28 64 53 52
+CLI0104,Garnier,Danielle,laportedanielle@example.org,Tanger,2026-10-20,0488231243
+CLI0105,Giraud,Josette,patriciathierry@example.net,Tétouan,2025-01-13,+33 7 77 99 79 95
+CLI0106,Techer,Thomas,brigittemercier@example.com,Meknès,2025-10-25,0426905814
+CLI0107,Pinto,Catherine,boyeralexandrie@example.com,Tétouan,2025-01-14,+33 (0)5 31 79 80 79
+CLI0108,Gilles,Laurent,josette78@example.org,Meknès,2025-01-03,02 41 51 82 03
+CLI0109,Neveu,Brigitte,hhardy@example.net,Agadir,2025-03-19,0508466590
+CLI0110,Lefort,Madeleine,christophe51@example.net,Fès,2026-04-26,04 37 49 25 19
+CLI0111,Dupré,Guy,thierry62@example.net,Marrakech,2026-05-20,+33 (0)4 67 86 52 81
+CLI0112,Imbert,Marguerite,xgregoire@example.org,Kénitra,2025-08-24,0328357332
+CLI0113,Meyer,Denis,camille18@example.net,,2026-08-26,+33 (0)4 81 92 96 22
+CLI0114,Arnaud,Véronique,michellenavarro@example.org,Rabat,2025-10-01,0376794738
+CLI0115,Dupuis,Thierry,xleclercq@example.net,Casablanca,2026-02-02,06 35 46 88 62
+CLI0116,Bourgeois,Suzanne,philipperoux@example.net,Rabat,2025-11-24,0241814124
+CLI0117,Lebreton,Denise,veroniquenguyen@example.org,Marrakech,2026-10-24,+33 6 25 06 06 85
+CLI0118,Huet,Alice,bessonmaurice@example.org,Marrakech,2025-07-21,+33 (0)4 80 22 04 72
+CLI0119,Thierry,Maryse,npons@example.org,Meknès,2026-10-20,+33 (0)1 46 43 28 98
+CLI0120,Briand,Frédéric,noel41@example.org,Tétouan,2025-05-20,06 33 11 79 80
+CLI0121,Lefort,Denise,michellemeunier@example.com,Rabat,2025-10-15,+33 (0)4 89 39 62 18
+CLI0122,Alves,Daniel,perriercharlotte@example.org,Meknès,2026-03-24,05 16 40 51 53
+CLI0123,Peron,Margaux,leleuines@example.net,Meknès,2026-06-26,0258058527
+CLI0124,Grenier,Christiane,suzannedufour@example.org,Tétouan,2026-05-26,01 64 43 03 05
+CLI0125,Ruiz,Denise,edevaux@example.com,Oujda,2024-12-14,+33 4 38 50 54 15
+CLI0126,Nguyen,Andrée,vcollin@example.org,Kénitra,2025-12-06,04 98 84 16 16
+CLI0127,Marion,Valentine,emiliecousin@example.com,Tanger,2025-02-03,+33 (0)4 76 44 79 62
+CLI0128,Blot,Capucine,caroline05@example.net,Kénitra,2025-10-19,0180165820
+CLI0129,Meunier,Claude,ifontaine@example.org,Casablanca,2025-05-18,0494690927
+CLI0130,Lemaître,Alix,eledoux@example.net,Rabat,2025-03-02,0545543102
+CLI0131,Didier,Diane,hguilbert@example.com,Kénitra,2026-07-10,0603947312
+CLI0132,Legrand,Catherine,michelehebert@example.org,Tanger,2026-08-07,0486188442
+CLI0133,Mendès,Mathilde,stephanieetienne@example.net,Agadir,2025-05-09,+33 (0)3 56 23 70 58
+CLI0134,Baudry,Alexandrie,icourtois@example.net,Rabat,2026-10-03,+33 (0)1 88 46 78 66
+CLI0135,Bruneau,David,timotheeclerc@example.org,Tanger,2025-10-31,04 85 28 92 26
+CLI0136,Gaudin,Bertrand,paulhonore@example.com,Meknès,2025-03-23,+33 4 74 35 84 14
+CLI0137,Pierre,Luce,gilbert49@example.net,Marrakech,2025-01-27,+33 2 90 29 95 90
+CLI0138,Leroy,Édouard,clercpenelope@example.net,Oujda,2025-06-09,+33 5 59 90 78 44
+CLI0139,Guillet,Patrick,dleger@example.org,Casablanca,2026-05-04,+33 (0)2 97 76 77 35
+CLI0140,Seguin,Guy,michelle55@example.com,Tanger,2025-02-25,0244537147
+CLI0141,Hoarau,Guy,girardstephane@example.com,Kénitra,2026-09-18,03 84 25 95 32
+CLI0142,Didier,Denise,tdidier@example.com,Marrakech,2024-12-04,+33 (0)5 36 87 33 95
+CLI0143,Rousseau,Benoît,clemence97@example.com,Kénitra,2026-01-06,+33 (0)2 45 62 45 65
+CLI0144,Lambert,Andrée,colasgabrielle@example.org,Rabat,2025-08-24,0221687849
+CLI0145,Bazin,Juliette,rodriguezetienne@example.com,Tanger,2025-09-01,0497239868
+CLI0146,Fournier,Benjamin,dos-santosmichele@example.com,Kénitra,2026-08-02,06 32 29 82 59
+CLI0147,Julien,Isaac,vchauvet@example.com,Tétouan,2026-02-20,0759470551
+CLI0148,Delattre,Isabelle,stephanie09@example.com,Fès,2025-06-10,+33 1 77 97 28 96
+CLI0149,Caron,Valentine,arthurbaudry@example.net,Marrakech,2025-02-09,+33 1 46 75 62 63
+CLI0150,Bouchet,Constance,uguyon@example.org,Agadir,2026-05-18,+33 3 60 85 78 65
+CLI0151,Giraud,Céline,emilie54@example.net,Marrakech,2025-11-27,+33 3 83 48 43 44
+CLI0152,Fischer,Marc,eprevost@example.com,Kénitra,2026-01-25,0442198665
+CLI0153,Leleu,Suzanne,stephanedupont@example.com,Kénitra,2026-05-24,+33 (0)4 86 74 73 38
+CLI0154,Dupuy,Gabrielle,guillaume19@example.net,Casablanca,2026-02-14,+33 3 81 08 33 01
+CLI0155,Pasquier,Vincent,rroussel@example.org,Tétouan,2024-11-20,+33 5 54 77 34 54
+CLI0156,Imbert,Charles,gilleshenriette@example.org,Agadir,2026-01-05,+33 (0)3 25 62 06 72
+CLI0157,Bouvet,Stéphane,petittheophile@example.net,Oujda,2026-02-27,+33 (0)4 80 47 88 72
+CLI0158,Bodin,Chantal,leon15@example.org,Casablanca,2026-06-06,03 88 20 54 93
+CLI0159,Roger,Juliette,glaunay@example.com,Rabat,2025-01-22,02 36 22 75 30
+CLI0160,Bertin,Alice,carolinechretien@example.com,Agadir,2025-07-30,0142453017
+CLI0161,Le Gall,Hugues,gtorres@example.net,Tanger,2026-07-06,0250459332
+CLI0162,Martel,Honoré,mletellier@example.com,Fès,2025-10-04,03 65 39 18 78
+CLI0163,Fischer,Agnès,thibaultfrederic@example.org,Casablanca,2026-08-21,+33 2 79 25 87 13
+CLI0164,Wagner,Isabelle,grobin@example.com,Fès,2026-08-06,+33 (0)6 31 28 67 90
+CLI0165,Vaillant,Célina,monique06@example.com,Tétouan,2026-08-12,+33 (0)3 65 91 06 51
+CLI0166,Allard,Charles,georgesarthur@example.com,Rabat,2025-09-29,+33 2 61 65 67 66
+CLI0167,Faure,Maggie,marcelleleveque@example.org,Rabat,2025-04-03,02 55 30 04 78
+CLI0168,Lamy,Élisabeth,prolland@example.com,Oujda,2025-08-11,+33 4 27 31 06 90
+CLI0169,Guillot,Lucas,rousseljeannine@example.org,Rabat,2025-10-28,+33 (0)3 82 06 73 83
+CLI0170,Faivre,Philippine,jolyconstance@example.com,Kénitra,2025-05-16,0473342836
+CLI0171,Ribeiro,Robert,pascaljeanne@example.net,Marrakech,2026-10-25,+33 5 65 87 05 68
+CLI0172,Julien,Marthe,jlejeune@example.com,Marrakech,2025-09-04,+33 6 63 34 27 08
+CLI0173,Pasquier,Arnaude,amelieberger@example.com,Oujda,2025-04-22,0228751830
+CLI0174,Royer,Alexandria,legrandlaurent@example.net,Kénitra,2026-06-01,+33 6 95 35 40 33
+CLI0175,Traore,Georges,sberger@example.net,Marrakech,2026-05-16,+33 5 45 38 54 67
+CLI0176,Joubert,Manon,thibault45@example.net,Tanger,2026-10-02,06 37 17 53 55
+CLI0177,Pasquier,Benjamin,nicolerodrigues@example.org,Kénitra,2025-06-06,04 50 23 53 69
+CLI0178,Moulin,Colette,pierre77@example.com,Tétouan,2025-03-26,0322287280
+CLI0179,Hardy,Arthur,larochebenoit@example.org,Meknès,2025-10-02,+33 3 72 12 03 87
+CLI0180,Besson,Charles,fdelmas@example.org,Fès,2024-11-21,01 43 08 48 40
+CLI0181,Gaudin,Sylvie,gcolin@example.org,Kénitra,2025-12-28,+33 3 80 39 84 54
+CLI0182,Chauvin,Édouard,anne79@example.org,Fès,2026-05-11,+33 4 57 10 16 66
+CLI0183,Courtois,Christelle,diazalain@example.net,,2025-03-29,+33 (0)8 06 59 18 03
+CLI0184,Lecomte,Marine,cdupuy@example.org,Meknès,2026-05-01,0158250392
+CLI0185,Chrétien,Valentine,,Agadir,2026-01-28,+33 5 34 85 62 18
+CLI0186,Vallet,Adélaïde,perrinbernadette@example.org,Oujda,2026-08-29,+33 (0)4 83 99 96 50
+CLI0187,Couturier,Richard,omarin@example.com,Kénitra,2026-01-19,05 81 29 61 94
+CLI0188,Hoarau,Michèle,perezrene@example.org,Oujda,2025-09-07,+33 5 34 55 11 04
+CLI0189,Hebert,Agnès,francois21@example.org,Rabat,2025-10-16,05 54 10 15 81
+CLI0190,Godard,Joséphine,alice04@example.com,Fès,2025-09-13,+33 (0)3 81 98 26 22
+CLI0191,Royer,Thibaut,clemence21@example.org,Fès,2025-10-19,0562471543
+CLI0192,Mace,Lorraine,nvalentin@example.org,Rabat,2025-11-06,+33 (0)2 61 40 65 96
+CLI0193,Boulanger,Brigitte,aurore92@example.com,Agadir,2025-07-23,+33 6 95 52 65 47
+CLI0194,Bruneau,Sabine,victormallet@example.com,Casablanca,2026-08-12,04 95 19 39 82
+CLI0195,Normand,Pauline,petitjeancelina@example.net,Tétouan,2025-04-27,04 44 16 72 43
+CLI0196,Fleury,Margaux,michellebriand@example.com,Kénitra,2025-01-12,06 95 96 88 68
+CLI0197,Da Silva,Sophie,martine89@example.net,Fès,2026-10-27,+33 (0)2 45 35 29 09
+CLI0198,Imbert,Margaret,vchretien@example.com,Tétouan,2025-02-06,+33 (0)2 38 43 88 89
+CLI0199,Lagarde,Hortense,,Fès,2025-11-10,+33 4 85 07 14 61
+CLI0200,Ferreira,Véronique,adelelanglois@example.com,,2025-11-04,+33 6 99 57 17 75
+CLI0041,Leclerc,Victoire,,Agadir,2026-05-10,+33 (0)5 19 70 54 66
+CLI0052,Berthelot,Patricia,marieollivier@example.net,Tétouan,2026-05-22,06 10 14 36 34
